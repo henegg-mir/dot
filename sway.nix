@@ -80,6 +80,10 @@ in
         {
           command = "swayidle -w timeout 300 '${lock-screen} --grace 2 --fade-in 0.2' timeout 900 'systemctl suspend' before-sleep '${lock-screen}'";
         }
+        {
+          command = "${pkgs.linux-wallpaperengine}/bin/linux-wallpaperengine --silent --screen-root eDP-1 --scaling fill 2684973058";
+        }
+
       ]);
 
       gaps = {

@@ -101,6 +101,7 @@ in
           mgba
           ani-cli
           win2xcur
+          linux-wallpaperengine
 
         ]
         ++ (lib.optionals desktop) [
